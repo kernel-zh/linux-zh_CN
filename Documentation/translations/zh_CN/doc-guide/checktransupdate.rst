@@ -4,8 +4,6 @@
 
 :Original: Documentation/doc-guide/checktransupdate.rst
 
-:译者: 慕冬亮 Dongliang Mu <dzm91@hust.edu.cn>
-
 检查翻译更新
 ============
 

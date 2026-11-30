@@ -2,9 +2,6 @@
 
 .. include:: ../disclaimer-zh_CN.rst
 
-:翻译:
- - 慕冬亮 Dongliang Mu <dzm91@hust.edu.cn>
-
 AI 编程助手
 +++++++++++
 

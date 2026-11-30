@@ -3,14 +3,6 @@
 .. include:: ../../disclaimer-zh_CN.rst
 .. include:: <isonum.txt>
 
-:翻译:
-
- 傅炜 Fu Wei <tekkamanninja@gmail.com>
-
-:校译:
-
- 傅炜 Fu Wei <tekkamanninja@gmail.com>
-
 OMAP 3 图像信号处理器 (ISP) 驱动
 ================================
 

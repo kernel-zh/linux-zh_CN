@@ -2,8 +2,6 @@
 
 .. include:: ../disclaimer-zh_CN.rst
 
-:Translator: Wang Wenhu <wenhu.wang@vivo.com>
-
 .. _cn_filesystems_index:
 
 ========================

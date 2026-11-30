@@ -1,7 +1,5 @@
 .. include:: ../disclaimer-zh_CN.rst
 
-:Translator: 赵军奎 Bernard Zhao <bernard@vivo.com>
-
 ============
 内核开发工具
 ============

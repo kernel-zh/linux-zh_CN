@@ -2,9 +2,6 @@
 
 .. include:: ../disclaimer-zh_CN.rst
 
-:翻译:
- - 慕冬亮 Dongliang Mu <dzm91@hust.edu.cn>
-
 ========================
 工具生成内容的内核准则
 ========================

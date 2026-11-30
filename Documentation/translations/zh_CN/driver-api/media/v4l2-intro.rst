@@ -2,14 +2,6 @@
 
 .. include:: ../../disclaimer-zh_CN.rst
 
-:翻译:
-
- 傅炜 Fu Wei <tekkamanninja@gmail.com>
-
-:校译:
-
- 傅炜 Fu Wei <tekkamanninja@gmail.com>
-
 介绍
 ----
 

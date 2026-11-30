@@ -2,11 +2,6 @@
 
 :Original: Documentation/maintainer/pull-requests.rst
 
-:译者:
-
- 吴想成 Wu XiangCheng <bobwxc@email.cn>
- 袁维杰 Weijie Yuan <wy@wyuan.org>
-
 如何创建拉取请求
 ================
 

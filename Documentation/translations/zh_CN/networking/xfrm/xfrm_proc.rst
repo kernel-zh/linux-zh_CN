@@ -2,10 +2,6 @@
 
 .. include:: ../../disclaimer-zh_CN.rst
 
-:翻译:
-
-   王亚鑫 Wang Yaxin <wang.yaxin@zte.com.cn>
-
 =================================
 XFRM proc - /proc/net/xfrm_* 文件
 =================================

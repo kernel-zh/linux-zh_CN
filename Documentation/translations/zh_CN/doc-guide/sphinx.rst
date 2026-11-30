@@ -3,10 +3,6 @@
 
 :Original: Documentation/doc-guide/sphinx.rst
 
-:译者:
- - 吴想成 Wu XiangCheng <bobwxc@email.cn>
- - 裘剑东 Jiandong Qiu <qiujiandong1998@gmail.com>
-
 简介
 ====
 

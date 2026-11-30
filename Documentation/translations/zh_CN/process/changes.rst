@@ -3,8 +3,6 @@
 
 :Original: Documentation/process/changes.rst
 
-:翻译: 裘剑东 Jiandong Qiu <qiujiandong1998@gmail.com>
-
 ==================
 编译内核的最小需求
 ==================
